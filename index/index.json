@@ -1,4 +1,360 @@
 {
-  "competitions": [],
+  "competitions": [
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "FireShell 2019",
+          "path": "competitions/fireshell/2019",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "uncategorized",
+                  "id": "fireshell-2019-main-uncategorized-001",
+                  "name": "babyheap",
+                  "path": "competitions/fireshell/2019/rounds/main/uncategorized/001-babyheap",
+                  "slug": "001-babyheap"
+                },
+                {
+                  "category": "uncategorized",
+                  "id": "fireshell-2019-main-uncategorized-002",
+                  "name": "casino",
+                  "path": "competitions/fireshell/2019/rounds/main/uncategorized/002-casino",
+                  "slug": "002-casino"
+                },
+                {
+                  "category": "uncategorized",
+                  "id": "fireshell-2019-main-uncategorized-003",
+                  "name": "leakless",
+                  "path": "competitions/fireshell/2019/rounds/main/uncategorized/003-leakless",
+                  "slug": "003-leakless"
+                },
+                {
+                  "category": "uncategorized",
+                  "id": "fireshell-2019-main-uncategorized-004",
+                  "name": "quotes_list",
+                  "path": "competitions/fireshell/2019/rounds/main/uncategorized/004-quotes-list",
+                  "slug": "004-quotes-list"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/fireshell/2019/rounds/main"
+            }
+          ],
+          "year": 2019
+        },
+        {
+          "divisions": [],
+          "name": "FireShell 2020",
+          "path": "competitions/fireshell/2020",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "uncategorized",
+                  "id": "fireshell-2020-main-uncategorized-001",
+                  "name": "FireHTTPD",
+                  "path": "competitions/fireshell/2020/rounds/main/uncategorized/001-firehttpd",
+                  "slug": "001-firehttpd"
+                },
+                {
+                  "category": "uncategorized",
+                  "id": "fireshell-2020-main-uncategorized-002",
+                  "name": "TemporaryFileSystemStorage",
+                  "path": "competitions/fireshell/2020/rounds/main/uncategorized/002-temporaryfilesystemstorage",
+                  "slug": "002-temporaryfilesystemstorage"
+                },
+                {
+                  "category": "uncategorized",
+                  "id": "fireshell-2020-main-uncategorized-003",
+                  "name": "TheReturnOfTheSideEffect",
+                  "path": "competitions/fireshell/2020/rounds/main/uncategorized/003-thereturnofthesideeffect",
+                  "slug": "003-thereturnofthesideeffect"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/fireshell/2020/rounds/main"
+            }
+          ],
+          "year": 2020
+        }
+      ],
+      "id": "fireshell",
+      "name": "FireShell",
+      "path": "competitions/fireshell"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "Pwn2Win 2018",
+          "path": "competitions/pwn2win/2018",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "uncategorized",
+                  "id": "pwn2win-2018-main-uncategorized-001",
+                  "name": "Minishell",
+                  "path": "competitions/pwn2win/2018/rounds/main/uncategorized/001-minishell",
+                  "slug": "001-minishell"
+                },
+                {
+                  "category": "uncategorized",
+                  "id": "pwn2win-2018-main-uncategorized-002",
+                  "name": "SuperStorage",
+                  "path": "competitions/pwn2win/2018/rounds/main/uncategorized/002-superstorage",
+                  "slug": "002-superstorage"
+                },
+                {
+                  "category": "uncategorized",
+                  "id": "pwn2win-2018-main-uncategorized-003",
+                  "name": "TPM20",
+                  "path": "competitions/pwn2win/2018/rounds/main/uncategorized/003-tpm20",
+                  "slug": "003-tpm20"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/pwn2win/2018/rounds/main"
+            }
+          ],
+          "year": 2018
+        },
+        {
+          "divisions": [],
+          "name": "Pwn2Win 2019",
+          "path": "competitions/pwn2win/2019",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "uncategorized",
+                  "id": "pwn2win-2019-main-uncategorized-001",
+                  "name": "full_troll",
+                  "path": "competitions/pwn2win/2019/rounds/main/uncategorized/001-full-troll",
+                  "slug": "001-full-troll"
+                },
+                {
+                  "category": "uncategorized",
+                  "id": "pwn2win-2019-main-uncategorized-002",
+                  "name": "random_vault",
+                  "path": "competitions/pwn2win/2019/rounds/main/uncategorized/002-random-vault",
+                  "slug": "002-random-vault"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/pwn2win/2019/rounds/main"
+            }
+          ],
+          "year": 2019
+        },
+        {
+          "divisions": [],
+          "name": "Pwn2Win 2020",
+          "path": "competitions/pwn2win/2020",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "uncategorized",
+                  "id": "pwn2win-2020-main-uncategorized-001",
+                  "name": "at_your_command",
+                  "path": "competitions/pwn2win/2020/rounds/main/uncategorized/001-at-your-command",
+                  "slug": "001-at-your-command"
+                },
+                {
+                  "category": "uncategorized",
+                  "id": "pwn2win-2020-main-uncategorized-002",
+                  "name": "butcher_bmc",
+                  "path": "competitions/pwn2win/2020/rounds/main/uncategorized/002-butcher-bmc",
+                  "slug": "002-butcher-bmc"
+                },
+                {
+                  "category": "uncategorized",
+                  "id": "pwn2win-2020-main-uncategorized-003",
+                  "name": "hardware_trojan_v2_pt2",
+                  "path": "competitions/pwn2win/2020/rounds/main/uncategorized/003-hardware-trojan-v2-pt2",
+                  "slug": "003-hardware-trojan-v2-pt2"
+                },
+                {
+                  "category": "uncategorized",
+                  "id": "pwn2win-2020-main-uncategorized-004",
+                  "name": "omnitmizer",
+                  "path": "competitions/pwn2win/2020/rounds/main/uncategorized/004-omnitmizer",
+                  "slug": "004-omnitmizer"
+                },
+                {
+                  "category": "uncategorized",
+                  "id": "pwn2win-2020-main-uncategorized-005",
+                  "name": "stolen_backdoor",
+                  "path": "competitions/pwn2win/2020/rounds/main/uncategorized/005-stolen-backdoor",
+                  "slug": "005-stolen-backdoor"
+                },
+                {
+                  "category": "uncategorized",
+                  "id": "pwn2win-2020-main-uncategorized-006",
+                  "name": "trusted_node",
+                  "path": "competitions/pwn2win/2020/rounds/main/uncategorized/006-trusted-node",
+                  "slug": "006-trusted-node"
+                },
+                {
+                  "category": "uncategorized",
+                  "id": "pwn2win-2020-main-uncategorized-007",
+                  "name": "tukro",
+                  "path": "competitions/pwn2win/2020/rounds/main/uncategorized/007-tukro",
+                  "slug": "007-tukro"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/pwn2win/2020/rounds/main"
+            }
+          ],
+          "year": 2020
+        },
+        {
+          "divisions": [],
+          "name": "Pwn2Win 2021",
+          "path": "competitions/pwn2win/2021",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "crypto",
+                  "id": "pwn2win-2021-main-crypto-001",
+                  "name": "A2S",
+                  "path": "competitions/pwn2win/2021/rounds/main/crypto/001-a2s",
+                  "slug": "001-a2s"
+                },
+                {
+                  "category": "crypto",
+                  "id": "pwn2win-2021-main-crypto-002",
+                  "name": "Oh_Anna_Julia",
+                  "path": "competitions/pwn2win/2021/rounds/main/crypto/002-oh-anna-julia",
+                  "slug": "002-oh-anna-julia"
+                },
+                {
+                  "category": "crypto",
+                  "id": "pwn2win-2021-main-crypto-003",
+                  "name": "cladorhizidae",
+                  "path": "competitions/pwn2win/2021/rounds/main/crypto/003-cladorhizidae",
+                  "slug": "003-cladorhizidae"
+                },
+                {
+                  "category": "crypto",
+                  "id": "pwn2win-2021-main-crypto-004",
+                  "name": "kangurei",
+                  "path": "competitions/pwn2win/2021/rounds/main/crypto/004-kangurei",
+                  "slug": "004-kangurei"
+                },
+                {
+                  "category": "crypto",
+                  "id": "pwn2win-2021-main-crypto-005",
+                  "name": "t00_rare",
+                  "path": "competitions/pwn2win/2021/rounds/main/crypto/005-t00-rare",
+                  "slug": "005-t00-rare"
+                },
+                {
+                  "category": "hardware",
+                  "id": "pwn2win-2021-main-hardware-001",
+                  "name": "the_ethernet_from_above",
+                  "path": "competitions/pwn2win/2021/rounds/main/hardware/001-the-ethernet-from-above",
+                  "slug": "001-the-ethernet-from-above"
+                },
+                {
+                  "category": "hardware",
+                  "id": "pwn2win-2021-main-hardware-002",
+                  "name": "the_real_ethernet_from_above",
+                  "path": "competitions/pwn2win/2021/rounds/main/hardware/002-the-real-ethernet-from-above",
+                  "slug": "002-the-real-ethernet-from-above"
+                },
+                {
+                  "category": "pwn",
+                  "id": "pwn2win-2021-main-pwn-001",
+                  "name": "accessing_the_truth",
+                  "path": "competitions/pwn2win/2021/rounds/main/pwn/001-accessing-the-truth",
+                  "slug": "001-accessing-the-truth"
+                },
+                {
+                  "category": "pwn",
+                  "id": "pwn2win-2021-main-pwn-002",
+                  "name": "baby_write_only_password_manag",
+                  "path": "competitions/pwn2win/2021/rounds/main/pwn/002-baby-write-only-password-manag",
+                  "slug": "002-baby-write-only-password-manag"
+                },
+                {
+                  "category": "pwn",
+                  "id": "pwn2win-2021-main-pwn-003",
+                  "name": "c_mon_see_my_vulns",
+                  "path": "competitions/pwn2win/2021/rounds/main/pwn/003-c-mon-see-my-vulns",
+                  "slug": "003-c-mon-see-my-vulns"
+                },
+                {
+                  "category": "pwn",
+                  "id": "pwn2win-2021-main-pwn-004",
+                  "name": "enlighten_me_pt_1",
+                  "path": "competitions/pwn2win/2021/rounds/main/pwn/004-enlighten-me-pt-1",
+                  "slug": "004-enlighten-me-pt-1"
+                },
+                {
+                  "category": "rev",
+                  "id": "pwn2win-2021-main-rev-001",
+                  "name": "highest_power",
+                  "path": "competitions/pwn2win/2021/rounds/main/rev/001-highest-power",
+                  "slug": "001-highest-power"
+                },
+                {
+                  "category": "rev",
+                  "id": "pwn2win-2021-main-rev-002",
+                  "name": "the_return_of_too_slow",
+                  "path": "competitions/pwn2win/2021/rounds/main/rev/002-the-return-of-too-slow",
+                  "slug": "002-the-return-of-too-slow"
+                },
+                {
+                  "category": "web",
+                  "id": "pwn2win-2021-main-web-001",
+                  "name": "hackus",
+                  "path": "competitions/pwn2win/2021/rounds/main/web/001-hackus",
+                  "slug": "001-hackus"
+                },
+                {
+                  "category": "web",
+                  "id": "pwn2win-2021-main-web-002",
+                  "name": "illusion",
+                  "path": "competitions/pwn2win/2021/rounds/main/web/002-illusion",
+                  "slug": "002-illusion"
+                },
+                {
+                  "category": "web",
+                  "id": "pwn2win-2021-main-web-003",
+                  "name": "ruthless_monster",
+                  "path": "competitions/pwn2win/2021/rounds/main/web/003-ruthless-monster",
+                  "slug": "003-ruthless-monster"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/pwn2win/2021/rounds/main"
+            }
+          ],
+          "year": 2021
+        }
+      ],
+      "id": "pwn2win",
+      "name": "Pwn2Win",
+      "path": "competitions/pwn2win"
+    }
+  ],
   "schema_version": "1.0"
 }
