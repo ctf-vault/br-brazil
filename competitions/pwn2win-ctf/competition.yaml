@@ -1,0 +1,42 @@
+schema_version: '1.0'
+id: pwn2win-ctf
+name: Pwn2Win
+country: BR
+organizer:
+  name: Epic Leet Team
+  website: null
+website: https://pwn2win.party/
+description: Pwn2Win is a capture-the-flag competition organised by Epic Leet Team. The archive contains 4 edition(s), from 2018 to 2021.
+metadata:
+  established_year: 2018
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/130/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 664
+  url: https://ctftime.org/event/664/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 822
+  url: https://ctftime.org/event/822/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 961
+  url: https://ctftime.org/event/961/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1186
+  url: https://ctftime.org/event/1186/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Pwn2Win
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

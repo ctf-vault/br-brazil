@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: pwn2win-ctf-2021
+competition_id: pwn2win-ctf
+year: 2021
+name: Pwn2Win 2021
+status: completed
+verification: verified
+dates:
+  start: '2021-05-28'
+  end: '2021-05-30'
+statistics:
+  participant_count: 185
+  challenge_count: null
+references:
+- title: CTFtime event 1186
+  url: https://ctftime.org/event/1186/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Pwn2Win/2021
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
