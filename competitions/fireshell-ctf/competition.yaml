@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: fireshell-ctf
+name: FireShell
+country: BR
+organizer:
+  name: FireShell
+  website: null
+website: https://ctf.fireshellsecurity.team/
+description: FireShell is a capture-the-flag competition organised by FireShell. The archive contains 2 edition(s), from 2019 to 2020.
+metadata:
+  established_year: 2019
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/278/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 727
+  url: https://ctftime.org/event/727/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 944
+  url: https://ctftime.org/event/944/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/FireShell
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
